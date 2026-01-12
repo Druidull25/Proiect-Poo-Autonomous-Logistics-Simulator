@@ -1,0 +1,4 @@
+------End of simulation-------
+Total profit: 4717
+Agents lost: 1
+Total deliveries: 10
